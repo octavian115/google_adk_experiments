@@ -1,5 +1,5 @@
 from google.adk.agents.llm_agent import Agent
-from google.adk.tools import BuiltInCodeExcecutor
+from google.adk.code_executors import BuiltInCodeExcecutor
 
 root_agent = Agent(
     model='gemini-3.5-flash',
