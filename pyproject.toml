@@ -1,0 +1,10 @@
+[project]
+name = "google-adk-experiments"
+version = "0.1.0"
+description = "Hands-on experiments while learning Google ADK"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=2.16.0",
+    "litellm>=1.112.1",
+]

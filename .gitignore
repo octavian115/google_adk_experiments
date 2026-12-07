@@ -1,0 +1,15 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+
+# ADK local session data
+.adk/
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
