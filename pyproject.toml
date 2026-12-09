@@ -5,7 +5,7 @@ description = "Hands-on experiments while learning Google ADK"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "google-adk>=2.16.0",
+    "google-adk[mcp]>=2.16.0",
     "langchain-tavily>=0.2.18",
     "litellm>=1.112.1",
 ]
