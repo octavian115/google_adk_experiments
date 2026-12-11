@@ -19,6 +19,7 @@ uv run adk web               # run from the repo root: every exp folder shows up
 | 02 | exp02_function_tools | Plain Python functions as tools | _planned_ |
 | 03 | exp03_tool_context_state | `ToolContext` and session state | _planned_ |
 | 04 | exp04_agent_as_tool | `AgentTool`, built-in `google_search` (Gemini only) | _planned_ |
+| 09 | [exp09_coding_agent](exp09_coding_agent/) | Coding agent: filesystem MCP + read-only GitHub MCP with `tool_filter` + a `run_shell` function tool | _in progress_ |
 | P1 | project_job_hunt_agent | Mini project: job-hunt assistant combining the above | _planned_ |
 
 ## Conventions
