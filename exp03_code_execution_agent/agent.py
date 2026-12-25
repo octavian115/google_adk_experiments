@@ -1,5 +1,5 @@
 from google.adk.agents.llm_agent import Agent
-from google.adk.code_executors import BuiltCodeExcecutor
+from google.adk.code_executors import BuiltInCodeExecutor
 
 root_agent = Agent(
     model='gemini-3.5-flash',
@@ -8,5 +8,5 @@ root_agent = Agent(
     instruction='Answer user questions to the best of your knowledge.'
                 'when a question involves calculations, data analysis, or anything '
                 'that benefits from code execution, write and run python code to answer the question. then exlain the result.',
-    code_executor=BuiltCodeExcecutor(),
+    code_executor=BuiltInCodeExecutor(),
 )
