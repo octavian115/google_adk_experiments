@@ -17,7 +17,7 @@ uv run adk web               # run from the repo root: every exp folder shows up
 |---|--------|----------------|--------------|--------|
 | 01 | [exp01_basic_agent](exp01_basic_agent/) | Minimal `Agent` on a non-Gemini model via `LiteLlm` (GPT-4o-mini) | One `Agent` + `adk web` gives runner, sessions and a dev UI out of the box | Done |
 | 02 | [exp02_google_agent](exp02_google_agent/) | Gemini agent with the built-in `google_search` tool | `google_search` only works with Gemini models | Built |
-| 03 | [exp03_code_execution_agent](exp03_code_execution_agent/) | Gemini's built-in code execution via `code_executor` | Code execution is set on the agent itself, not passed in `tools` | Needs fix: import typo |
+| 03 | [exp03_code_execution_agent](exp03_code_execution_agent/) | Gemini's built-in code execution via `code_executor` | Code execution is set on the agent itself, not passed in `tools` | Built |
 | 04 | [exp04_tavily_search_agent](exp04_tavily_search_agent/) | Third-party tool: Tavily search through `LangchainTool` | Existing LangChain tools can be wrapped and reused in ADK | Done |
 | 05 | [exp05_world_clock_agent](exp05_world_clock_agent/) | Plain Python function as a tool | The type hints and docstring tell the model how to call the function | Done |
 | 06 | [exp06_combined_tool_agent](exp06_combined_tool_agent/) | Function tool + Tavily + code execution in one agent | Built-in code execution can't be mixed with function tools, so it goes in a sub-agent wrapped with `AgentTool` | Done |
